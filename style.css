@@ -1,0 +1,101 @@
+body {
+    font-family: "Sora";
+}
+
+p {
+    text-align: center;
+}
+
+.display {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+
+    p {
+        font-weight: 800;
+        font-size: 25px;
+    }
+}
+
+.gk {
+    position: absolute;
+    margin-top: 70px;
+    margin-left: 618px;
+    font-size: 40px;
+    transition: transform 0.8s ease-in-out;
+}
+
+.penalty {
+    display: grid;
+    margin-top: 300px;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+
+    .ball {
+        display: flex;
+        justify-content: center;
+        margin-left: -10px;
+        font-size: 25px;
+        transition: transform 0.8s ease-in-out;
+    }
+
+    .direction {
+        display: flex;
+        gap: 40px;
+
+        button {
+            border: none;
+            padding: 0.5rem;
+            background: linear-gradient(to right, #471b1b, #fff);
+            cursor: pointer;
+            border-radius: 3px;
+            font-family: "Sora";
+            font-weight: 800;
+        }
+
+        button:hover {
+            background: linear-gradient(to right, #fff, #471b1b);
+            transition: transform 1s ease-in-out;
+        }
+    }
+}
+
+.continue {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #a19797;
+    padding: 1.3rem;
+    position: absolute;
+    border-radius: 10px;
+    color: #f1e2e2;
+    width: 400px;
+    bottom: 200px;
+    left: 425px;
+    background: linear-gradient(to right, #471b1b, #fff);
+
+    .continueBtn {
+        display: flex;
+        gap: 40px;
+
+        button {
+            border: none;
+            padding: 0.5rem;
+            width: 70px;
+            background: linear-gradient(to right, #e0f006, #fff);
+            cursor: pointer;
+            border-radius: 3px;
+            font-family: "Sora";
+            font-weight: 800;
+        }
+
+        button:hover {
+            background: linear-gradient(to right, #fff, #e0f006);
+        }
+    }
+}
+
+.show {
+    display: flex;
+}

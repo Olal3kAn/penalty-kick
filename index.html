@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Mini Project</title>
+</head>
+
+<body>
+    <p>Penalty Master</p>
+    <div class="display">
+        <p id="shooTaken">0</p>
+        <p id="scoreDisplay">0</p>
+        <p id="savesDisplay">0</p>
+    </div>
+    <div class="gk" id="gk">🧤</div>
+    <div class="penalty">
+        <div class="ball" id="ball">⚽</div>
+        <div class="direction">
+            <button class="shootBtn" data-direction="left">LEFT</button>
+            <button class="shootBtn" data-direction="middle">CENTRE</button>
+            <button class="shootBtn" data-direction="right">RIGHT</button>
+        </div>
+    </div>
+    <div class="continue" id="continued">
+        <h3>Game Over!!!</h3>
+        <p id="wld"></p>
+        <p>Would you like to continue???</p>
+        <div class="continueBtn">
+            <button type="button" id="yes">Yes</button>
+            <button type="button" id="no">NO</button>
+        </div>
+    </div>
+    <p id="message"></p>
+    <script src="main.js"></script>
+</body>
+
+</html>
